@@ -3,7 +3,7 @@
 A Streamlit web application that predicts whether a student is **At Risk** of scoring below passing marks early based on study habits, past failures, absences, and interim grades, helping educators offer timely support.
 
 ## Live Demo
-- **Streamlit App:** `https://student-performance-predictor-hepkoxqzpxwsdj6ogj2q7r.streamlit.app/`[cite: 9]
+- **Streamlit App:** https://student-performance-predictor-hjg9xxqrzpcwsdp6cg2qz2.streamlit.app/[cite: 9]
 
 ## Tech Stack
 - **Python**
